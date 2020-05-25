@@ -1,24 +1,38 @@
 Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
-Gedaan door: 
-[In Github kun je Kanban boards aanmaken, een soort Trello Boards. Je vindt dit bovenaan in het menu onder Projects. Er is een board aangemaakt met als naam Takenlijst. Zet hierin de takenlijst die je vorige week gemaakt hebt. Iedere taak moet kort zijn (binnen een paar uur te realiseren) en gekoppeld worden aan 1 persoon. 
-Vermeld hieronder of dat gebeurd is en hoe dat ging]
+Gedaan door: Nick van Slooten,Nick de Goeij, Mitchell Nooitgedacht
+[Nick van Slooten heeft de takenlijst gemaakt. en de rest heeft zichzelf ingeschreven bij de taken die ze wouden doen.]
 
 # Actoren en rechten
-Gedaan door: 
-[Zet hieronder de tabel met actoren die je vorige week gemaakt hebt.]
+Gedaan door: Nick de Goeijj
+[Wat moet een gebruiker kunnen?
+1. Een gebruiker moet kunnen inloggen.
+2. Een gebruiker moet ook kunnen inschrijven voor activiteiten
+3. Een gebruiker moet zich kunnen inschrijven voor cursussen
+4. Een gebruiker moet kunnen navigeren door de website.
+5. Een gebruiker moet kunnen uitloggen
+Wat moet een beheerder kunnen?
+1. Een beheerder moet kunnen inloggen
+2. Een beheerder moet tekst kunnen aanpassen op de pagina’s zodat de informatie relevant kan blijven
+3. Een beheerder moet tekst kunnen verwijderen.
+4. Een beheerder moet Pagina’s kunnen aanmaken en verwijderen/aanpassen.
+Wat moet een administrator kun]
+1. Een Administrator moet nieuwe evenementen/activiteiten kunnen toevoegen
+2. Een Administrator moet de inschrijvingen kunnen inzien en beheren.
+3. Een Administrator moet evenementen/activiteiten kunnen verwijderen
+4. Een Administrator moet alles kunnen wat de rollen onder hem ook heeft.
 
 # Evaluatie Oefen-repository aanmaken
-Gedaan door: 
-[Evalueer dan als groep hoe het gegaan is. Wat ging goed en wat niet? Hoe hebben jullie problemen opgelost? Welke afspraken hebben jullie gemaakt? Welke desktop app hebben jullie gekozen en waarom? Hoe is jullie kennis van github? Hebben jullie LinkedinLearning cursus gebruikt (https://www.linkedin.com/learning/learning-github) ? Waarom wel of niet?]
+Gedaan door: Nick van Slooten
+[We hadden op het begin wat problemen met artisan commands. Maar dat hebben we opgelost. Dit hebben we met ze alle gedaan. Wij hebben gekozen om Gitkraken te gaan gebruiken. Wij vonden dit een makkelijk programma om te gebruiken voor Git. Wij hebben allemaal github eerder gebruikt. Bij sommige is github wat makkelijker te gebruiken. en bij Nick de goeij ging alles een stuk moeilijker maar na veel hulp is het hem wel gelukt. Nick van Slooten en Mitchell nooitgedacht hebben geen cursus hoeven te gebruiken omdat wij al wisten hoe github werkte. Maar wij hebben Nick de goeij geadviseerd om wat cursussen te doen zodat hij beter word.]
 
 # Desktop App
-Gedaan door: 
-[Kies als groep een desktop app die jullie willen gebruiken (github desktop, gitkraken et cetera). Vermeld hier welke je gekozen hebben en waarom]
+Gedaan door: Nick van Slooten,Nick de Goeij,Mitchell Nooitgedacht
+[Wij hebben gekozen om Gitkraken te gaan gebruiken. Wij vonden dit een makkelijk programma om te gebruiken voor Git..]
 
 # Laravel Repo
-Gedaan door: 
-[Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]
+Gedaan door: Nick van Slooten
+[Ik heb eerst de repo aangemaakt. daarna gecloned naar mijn eigen computer. hier heb ik mijn laravel applicatie aangemaakt en heb ik met gitkraken het gepushed naar de master.]
 
 
