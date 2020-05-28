@@ -6,7 +6,7 @@ Ik ga aan de Database migrations werken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Het is een nieuw iets voor mij dus ik moet zelf research doen. hoe ik dat moet doen. Het team kan hier zeker bij werken.
 
-# Nick
+# Nick de Goeij
 **Ik heb de basis van GIT geleerd en de oefenopdracht gemaakt van project**
 
 **Ik ga vandaag een goed begin maken aan de contact pagina.**
