@@ -14,9 +14,10 @@ Het is een nieuw iets voor mij dus ik moet zelf research doen. hoe ik dat moet d
 **Ik verwacht zeker obstakels maar dat zal met GIT vooral zijn en dat moet goedkomen met een beetje hulp**
 
 
-# Naam3
+# Mitchell
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Dit was de eerste standup , hiervoor hebben we de takenlijst gemaakt.
 **Wat ga je vandaag doen?**
-
+Bootstrap installeren
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakales bij het installeren bootstrap installeren.
