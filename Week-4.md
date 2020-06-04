@@ -9,9 +9,12 @@ Ik ga beginnen aan de Stertselaar pagina en ik verwacht nog wel wat problemen ma
 
 # Nick 
 **Wat heb je sinds de vorige stand-up gedaan?**
+
 Ik heb database migrations gemaakt. doormiddel van het gemaakte erd.
 **Wat ga je vandaag doen?**
+
 IK ga een begin maken aan de activiteiten pagina. eerst de frontend daarna de backend
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik heb niet veel kennis met laravel. dus dit word een probleem. ik denk dat het team hierbij kan helpen. maar we hebben allebei weinig kennis van laravel. dus het is veel zelf dingen opzoeken
 
