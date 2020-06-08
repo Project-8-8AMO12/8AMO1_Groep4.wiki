@@ -9,14 +9,18 @@
 
 Ik verwacht wat probleempjes met bootstrap maar daat gaat mitchell mij mee helpen.**
 
-
-## Naam2 
+## Mitchell Nooitgedacht
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Een logo gemaakt.
 
 **Wat ga je vandaag doen?**
 
+2 pagina's met 1tje CMS erachter. 
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ja maar wordt lekker veel googelen en dan komt het wel goed.
 
 ## Naam3
 **Wat heb je sinds de vorige stand-up gedaan?**
@@ -31,15 +35,9 @@ Ik verwacht wat probleempjes met bootstrap maar daat gaat mitchell mij mee helpe
 ## Mitchell Nooitgedacht
 **Wat heb je sinds de vorige stand-up gedaan?**
 
-Een logo gemaakt.
-
 **Wat ga je vandaag doen?**
 
-2 pagina's met 1tje CMS erachter. 
-
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
-Ja maar wordt lekker veel googelen en dan komt het wel goed.
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
