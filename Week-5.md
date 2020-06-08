@@ -1,6 +1,6 @@
 # Maandag
 
-## Naam1
+## Nick de Goeij
 **Ik heb de helft van de contact en stertselaar pagina gemaakt.**
 
 **Wat ga je vandaag doen?**
