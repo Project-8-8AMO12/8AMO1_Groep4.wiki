@@ -1,11 +1,13 @@
 # Maandag
 
 ## Naam1
-**Wat heb je sinds de vorige stand-up gedaan?**
+**Ik heb de helft van de contact en stertselaar pagina gemaakt.**
 
 **Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Ik ga de stertselaar pagina vandaag proberen af te maken en responsive te maken.
+
+Ik verwacht wat probleempjes met bootstrap maar daat gaat mitchell mij mee helpen.**
 
 
 ## Naam2 
