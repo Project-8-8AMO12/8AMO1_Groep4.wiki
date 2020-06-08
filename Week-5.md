@@ -22,13 +22,13 @@ Een logo gemaakt.
 
 Ja maar wordt lekker veel googelen en dan komt het wel goed.
 
-## Naam3
+## Nick van Slooten
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb een stuk verder gewerkt aan mijn pagina.
 **Wat ga je vandaag doen?**
-
+Ik ga mijn activiteitenpagina afmaken.
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+De backend achter mijn pagina word veel uitzoeken en tutorials bekijken.
 
 # Donderdag
 
