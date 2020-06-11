@@ -48,13 +48,13 @@ Posts realiseren voor pagina's;
 
 Google , en ja ze kunnen me helpen als hun er wat meer van weten.
 
-## Naam2 
+## Nick van Slooten
 **Wat heb je sinds de vorige stand-up gedaan?**
-
+Ik heb mijn activiteitenpagina zo goed als af.
 **Wat ga je vandaag doen?**
-
+ik ga hem helemaal afmaken met backend erbij
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
-
+ja. want laravel is nog vrij nieuw voor mij dus dat is wat moeilijker voor mij
 
 ## Naam3
 **Wat heb je sinds de vorige stand-up gedaan?**
