@@ -38,9 +38,15 @@ De backend achter mijn pagina word veel uitzoeken en tutorials bekijken.
 ## Mitchell Nooitgedacht
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Een login gemaakt met roles erachter.
+
 **Wat ga je vandaag doen?**
 
+Posts realiseren voor pagina's;
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Google , en ja ze kunnen me helpen als hun er wat meer van weten.
 
 ## Naam2 
 **Wat heb je sinds de vorige stand-up gedaan?**
