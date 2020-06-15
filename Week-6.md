@@ -19,9 +19,16 @@ Ik verwacht niet echt obstakels. gewoon veel uitzoeken op internet
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+Ik heb een login aangemaakt met rollen zodat we kunnen inloggen naar de dashboard pagina ,
+ook heb ik de nav bar responsive gemaakt en de nav bar opgesplitst tussen home en de dashboard.
+
 **Wat ga je vandaag doen?**
 
+Vandaag ga ik beginnen met de dashboard pagina waar we af kunnen editen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Nee het is alleen css en html
 
 # Donderdag
 
