@@ -6,13 +6,16 @@ Ik heb sinds de vorige standup niet heel veel kunnen doen helaas, gelukkig kan i
 Ik ga proberen zoveel mogelijk meters te maken met de pagina's
 Ik verwacht opzich geen problemen als ik de bootstrap template krijg van mitchell dan moet het goed komen!
 
-## Naam
+## Nick
 **Wat heb je sinds de vorige stand-up gedaan?**
 
+IK heb activiteiten pagina afgemaakt
 **Wat ga je vandaag doen?**
 
+Verder aan de volgende pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
+Ik verwacht niet echt obstakels. gewoon veel uitzoeken op internet
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
 
