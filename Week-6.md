@@ -45,14 +45,23 @@ De home pagina afmaken
 
 nee
 
-## Naam
+## Nick van Slooten
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Ik heb mijn nieuws pagina bijna afgemaakt
 
 **Wat ga je vandaag doen?**
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nieuws pagina helemaal afmaken
+**Verwacht obstakels/problemen 
 
-## Naam
+zie je? Kan het team je helpen?**
+
+
+nee
+
+
+## Nick de Goeijj (afwezig)
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 **Wat ga je vandaag doen?**
