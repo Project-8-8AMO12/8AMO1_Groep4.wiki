@@ -53,9 +53,8 @@ Ik heb mijn nieuws pagina bijna afgemaakt
 **Wat ga je vandaag doen?**
 
 Nieuws pagina helemaal afmaken
-**Verwacht obstakels/problemen 
 
-zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 
 nee
