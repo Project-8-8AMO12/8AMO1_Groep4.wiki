@@ -16,7 +16,7 @@ Verder aan de volgende pagina
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 
 Ik verwacht niet echt obstakels. gewoon veel uitzoeken op internet
-## Naam
+Mitchell
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 Ik heb een login aangemaakt met rollen zodat we kunnen inloggen naar de dashboard pagina ,
@@ -32,12 +32,18 @@ Nee het is alleen css en html
 
 # Donderdag
 
-## Naam
+Mitchell
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+De login gestyled
 
 **Wat ga je vandaag doen?**
 
+De home pagina afmaken
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+nee
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
