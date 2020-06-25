@@ -1,6 +1,7 @@
 # Donderdag
 
 Mitchell
+
 **Wat heb je sinds de vorige stand-up gedaan?**
 
 De login gerealiseerd
