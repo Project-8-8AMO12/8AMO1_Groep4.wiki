@@ -28,9 +28,14 @@ Stertselaar pagina
 
 Ja
 
-## Naam
+## Nick van Slooten
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Nieuwspagina en activiteitenpagina afgemaakt
 
 **Wat ga je vandaag doen?**
 
+Bijenstal afmaken en beheerpaneel tekst aan beginnen
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+ja. Ik heb nog nooit database veranderingen gemaakt in laravel. dus dat is iets nieuws voor mij
