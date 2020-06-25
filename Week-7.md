@@ -14,12 +14,19 @@ Beginnen met de agenda pagina
 
 Nee
 
-## Naam
+Nick de goeij
+
 **Wat heb je sinds de vorige stand-up gedaan?**
+
+Contact pagina verbeterd
 
 **Wat ga je vandaag doen?**
 
+Stertselaar pagina
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+
+Ja
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
